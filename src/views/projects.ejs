@@ -26,43 +26,12 @@
           <p>Selected work demonstrating engineering skills and problem solving.</p>
         </section>
 
-        <section class="card-grid">
-          <% if (projects.length === 0) { %>
-            <p style="color: var(--muted); text-align: center; grid-column: 1 / -1;">
-              No projects yet. Add projects by editing <code>data/projects.json</code>
-            </p>
-          <% } else { %>
-            <% projects.forEach((project) => { %>
-              <article class="card project-card interactive-card">
-                <% if (project.image) { %>
-                  <div class="card-image" style="background-image: url('<%= project.image %>'); background-size: cover; background-position: center;"></div>
-                <% } else { %>
-                  <div class="card-image placeholder-image"></div>
-                <% } %>
-                <div class="card-body">
-                  <h2 class="card-title">
-                    <% if (project.link) { %>
-                      <a href="<%= project.link %>" target="_blank" rel="noreferrer" style="color: inherit; text-decoration: none;">
-                        <%= project.title %>
-                      </a>
-                    <% } else { %>
-                      <%= project.title %>
-                    <% } %>
-                  </h2>
-                  <p class="card-text"><%= project.description %></p>
-                  <% if (project.technologies && project.technologies.length > 0) { %>
-                    <div style="margin-top: 0.75rem; display: flex; flex-wrap: wrap; gap: 0.4rem;">
-                      <% project.technologies.forEach((tech) => { %>
-                        <span style="font-size: 0.75rem; padding: 0.25rem 0.5rem; background: var(--bg-soft); border-radius: 4px; color: var(--muted);">
-                          <%= tech %>
-                        </span>
-                      <% }); %>
-                    </div>
-                  <% } %>
-                </div>
-              </article>
-            <% }); %>
-          <% } %>
+        <section style="text-align: center; padding: 4rem 2rem;">
+          <div style="font-size: 4rem; margin-bottom: 1rem; opacity: 0.5;">🚧</div>
+          <h2 style="font-size: 2.5rem; margin: 0 0 1rem; color: var(--text);">Coming Soon</h2>
+          <p style="font-size: 1.1rem; color: var(--muted); max-width: 500px; margin: 0 auto;">
+            Projects will be added soon. Stay tuned for updates showcasing my work and technical skills.
+          </p>
         </section>
       </main>
 
